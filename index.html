@@ -1,102 +1,127 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Mulualem Y. Mare — Data Analyst portfolio, projects, skills, and experience.">
-  <meta name="theme-color" content="#fbfbf9">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mulualem Y. Mare | Data Analyst</title>
+  <meta name="description" content="Portfolio of Mulualem Y. Mare, data analyst: projects, skills and experience.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="topbar">
-  <nav class="nav wrap" aria-label="Main navigation">
-    <a class="identity" href="#home" aria-label="Mulualem Y. Mare home">
-      <span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span>
-      <span>Mulualem Y. Mare</span>
-    </a>
-    <button class="menu-button" id="menuButton" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu"><span></span><span></span></button>
-    <div class="nav-menu" id="navMenu">
-      <a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
-      <a class="resume-button" href="https://docs.google.com/document/d/YOUR_GOOGLE_DOC_ID/edit" target="_blank" rel="noopener noreferrer">Resume ↗</a>
-    </div>
-  </nav>
-</header>
+  <a class="skip" href="#main">Skip to content</a>
 
-<main>
-  <section class="hero wrap" id="home">
-    <div class="hero-copy">
-      <p class="eyebrow"><span class="green-dot"></span> DATA ANALYST</p>
-      <h1>Mulualem Y. Mare<span class="period">.</span></h1>
-      <p class="intro">I use data analysis, SQL, and visualization to uncover insights, understand business performance, and help teams make informed decisions.</p>
-      <div class="hero-actions">
-        <a class="primary-button" href="#projects">View projects <span>↓</span></a>
-        <a class="social-icon" href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.76 2.07 3.4 1.48.1-.72.39-1.22.7-1.5-2.47-.28-5.07-1.24-5.07-5.5 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.27-2.6 5.21-5.08 5.49.4.35.75 1.02.75 2.06v3.04c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
-        </a>
-        <a class="social-icon linkedin" href="https://www.linkedin.com/in/YOUR_LINKEDIN_PROFILE/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.7H4.96V9.14h2.97v9.56ZM6.44 7.83a1.72 1.72 0 1 1 0-3.44 1.72 1.72 0 0 1 0 3.44Zm12.27 10.87h-2.96v-4.65c0-1.11-.02-2.54-1.55-2.54-1.55 0-1.79 1.21-1.79 2.46v4.73H9.45V9.14h2.84v1.3h.04c.4-.75 1.36-1.55 2.8-1.55 3 0 3.58 1.97 3.58 4.54v5.27Z"/></svg>
-        </a>
+  <header class="nav">
+    <a class="brand" href="#">Mulualem Y. Mare</a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="hero"><div class="wrap hero-grid">
+      <div>
+      <h1>Data analyst who turns messy data into clear decisions.</h1>
+      <p>I clean, analyze and visualize data so teams can see what is happening and what to do next.</p>
+      <p class="actions">
+        <!-- EDIT: replace the three links below -->
+        <a class="button" href="https://docs.google.com/document/d/YOUR_DOC_ID/view" target="_blank" rel="noopener">View resume</a>
+        <a href="https://www.linkedin.com/in/YOUR_USERNAME" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/YOUR_USERNAME" target="_blank" rel="noopener">GitHub</a>
+      </p>
       </div>
-      <p class="hero-location">Based in the United States <span>·</span> Open to opportunities</p>
-    </div>
-    <div class="hero-visual" aria-label="Abstract illustration of a rising data chart">
-      <div class="dot-grid"></div>
-      <span class="plus plus-a">+</span><span class="plus plus-b">+</span><span class="plus plus-c">+</span><span class="plus plus-d">+</span>
-      <svg class="data-art" viewBox="0 0 570 440" role="img" aria-label="Rising bar chart and upward trend line">
-        <path class="shadow" d="M145 354 224 315 303 356 222 397Z"/><path class="shadow" d="m270 300 98-49 97 51-98 49Z"/><path class="shadow" d="m390 210 91-47 83 43-91 48Z"/>
-        <path class="bar-white" d="m95 291 66-34 67 34-67 35Z"/><path class="bar-white-side" d="M161 326v94l67-35v-94Z"/><path class="bar-white-front" d="M95 291v94l66 35v-94Z"/>
-        <path class="bar-light" d="m248 205 66-34 67 34-67 35Z"/><path class="bar-light-side" d="M314 240v130l67-35V205Z"/><path class="bar-light-front" d="M248 205v130l66 35V240Z"/>
-        <path class="bar-green" d="m376 110 66-34 67 34-67 35Z"/><path class="bar-green-side" d="M442 145v169l67-35V110Z"/><path class="bar-green-front" d="M376 110v169l66 35V145Z"/>
-        <path class="bar-dark" d="m466 18 57-29 57 29-57 30Z"/><path class="bar-dark-side" d="M523 48v224l57-30V18Z"/><path class="bar-dark-front" d="M466 18v224l57 30V48Z"/>
-        <path class="trend" d="m53 226 98-119 88-18 91-111 103-76" transform="translate(0 155)"/>
-        <path class="trend" d="m53 226 98-119 88-18 91-111 103-76" transform="translate(0 155)"/>
-        <circle class="trend-point" cx="53" cy="381" r="8"/><circle class="trend-point" cx="151" cy="262" r="8"/><circle class="trend-point" cx="239" cy="244" r="8"/><path class="arrow" d="m419 138 1-31-31 4"/>
+      <svg class="chart" viewBox="0 0 320 220" role="img" aria-label="Decorative chart trending upward">
+        <g class="bars"><rect x="20" y="150" width="30" height="50"/><rect x="70" y="128" width="30" height="72"/><rect x="120" y="140" width="30" height="60"/><rect x="170" y="100" width="30" height="100"/><rect x="220" y="76" width="30" height="124"/><rect x="270" y="45" width="30" height="155"/></g>
+        <polyline class="trend" pathLength="1" points="35,128 85,102 135,113 185,72 235,48 285,18"/>
+        <circle class="dot" cx="285" cy="18" r="7"/>
       </svg>
-    </div>
-    <div class="hero-rule"></div>
-  </section>
+    </div></div>
+    <div class="wrap">
 
-  <section class="section wrap" id="projects">
-    <div class="section-title"><div><p class="eyebrow">01 / SELECTED WORK</p><h2>Projects<span class="period">.</span></h2></div><p class="section-description">A selection of projects that demonstrate how I turn data into useful insights.</p></div>
-    <div class="project-grid">
-      <article class="project-card"><div class="project-art art-sales"><span>01</span><div class="bars"><i></i><i></i><i></i><i></i><i></i></div></div><p class="project-type">SQL · POWER BI · EXCEL</p><h3>Sales Performance Analysis</h3><p>Explore sales trends, product performance, and regional results to identify business opportunities and communicate findings through clear reporting.</p><a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_SALES_REPOSITORY" target="_blank" rel="noopener noreferrer">View GitHub repository ↗</a></article>
-      <article class="project-card"><div class="project-art art-customer"><span>02</span><div class="scatter"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><p class="project-type">PYTHON · PANDAS · JUPYTER</p><h3>Customer Behavior Analysis</h3><p>Clean and explore customer data, identify patterns and segments, and translate behavioral findings into practical recommendations.</p><a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_CUSTOMER_REPOSITORY" target="_blank" rel="noopener noreferrer">View GitHub repository ↗</a></article>
-      <article class="project-card"><div class="project-art art-kpi"><span>03</span><div class="donut"></div><div class="legend"><i></i><i></i><i></i></div></div><p class="project-type">TABLEAU · SQL · KPI REPORTING</p><h3>Operational KPI Dashboard</h3><p>Build a dashboard to monitor operational metrics, highlight performance gaps, and make important measures easier to understand.</p><a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_KPI_REPOSITORY" target="_blank" rel="noopener noreferrer">View GitHub repository ↗</a></article>
-    </div>
-    <p class="hint">Replace the sample project details and repository links with your own completed projects before publishing.</p>
-  </section>
+    <section id="about">
+      <h2>About</h2>
+      <div>
+        <p>[Two or three sentences: your background, the industries or problems you care about, and the kind of role you want.]</p>
+      </div>
+    </section>
 
-  <section class="section skills-section" id="skills"><div class="wrap">
-    <div class="section-title"><div><p class="eyebrow">02 / WHAT I USE</p><h2>Skills<span class="period">.</span></h2></div><p class="section-description">Tools and methods I use to explore, analyze, and communicate data.</p></div>
-    <div class="skills-list">
-      <div><span class="skill-number">01</span><h3>Data analysis</h3><p>Exploratory analysis · Data cleaning · Statistics · KPI development</p></div>
-      <div><span class="skill-number">02</span><h3>Query & programming</h3><p>SQL · Python · Pandas · Excel</p></div>
-      <div><span class="skill-number">03</span><h3>Visualization</h3><p>Power BI · Tableau · Dashboard design · Data storytelling</p></div>
-      <div><span class="skill-number">04</span><h3>Tools & workflow</h3><p>Git · GitHub · Jupyter Notebook · Reporting</p></div>
-    </div>
-    <p class="hint">Edit this list to match your actual skills and proficiency.</p>
-  </div></section>
+    <section id="projects">
+      <h2>Projects</h2>
+      <div>
+        <!-- EDIT: copy an <article> to add a project -->
+        <article class="card">
+          <svg class="thumb" viewBox="0 0 300 120" aria-hidden="true"><rect x="30" y="60" width="30" height="40"/><rect x="80" y="40" width="30" height="60"/><rect x="130" y="50" width="30" height="50"/><rect x="180" y="20" width="30" height="80"/><rect x="230" y="30" width="30" height="70"/></svg>
+          <h3>Sales performance dashboard</h3>
+          <p>[Question you answered, data used, what you did, and the result, ideally with a number.]</p>
+          <p class="meta">Power BI, SQL, DAX</p>
+          <a href="https://github.com/YOUR_USERNAME/sales-dashboard" target="_blank" rel="noopener">Code for sales dashboard</a>
+        </article>
+        <article class="card">
+          <svg class="thumb" viewBox="0 0 300 120" aria-hidden="true"><path d="M20 25 C90 30 100 85 160 80 S240 92 280 95"/><circle cx="160" cy="80" r="6"/></svg>
+          <h3>Customer churn analysis</h3>
+          <p>[Question you answered, data used, what you did, and the result.]</p>
+          <p class="meta">Python, pandas, scikit-learn</p>
+          <a href="https://github.com/YOUR_USERNAME/churn-analysis" target="_blank" rel="noopener">Code for churn analysis</a>
+        </article>
+        <article class="card">
+          <svg class="thumb" viewBox="0 0 300 120" aria-hidden="true"><circle cx="50" cy="35" r="7"/><circle cx="80" cy="85" r="7"/><circle cx="60" cy="62" r="7"/><path d="M95 60H190M175 45l15 15-15 15"/><rect x="215" y="30" width="18" height="60"/><rect x="245" y="30" width="18" height="60"/></svg>
+          <h3>Data cleaning pipeline</h3>
+          <p>[Question you answered, data used, what you did, and the result.]</p>
+          <p class="meta">Python, SQL</p>
+          <a href="https://github.com/YOUR_USERNAME/data-cleaning" target="_blank" rel="noopener">Code for cleaning pipeline</a>
+        </article>
+      </div>
+    </section>
 
-  <section class="section wrap" id="experience"><div class="section-title"><div><p class="eyebrow">03 / MY BACKGROUND</p><h2>Experience<span class="period">.</span></h2></div><p class="section-description">A brief overview of my professional journey and relevant experience.</p></div>
-    <div class="experience-list">
-      <article><div class="experience-date">202X — PRESENT</div><div><h3>Data Analyst <span>· Company Name</span></h3><p>Summarize your responsibilities, analytical work, tools, and measurable results. Highlight how your work helped teams or improved decisions.</p></div></article>
-      <article><div class="experience-date">202X — 202X</div><div><h3>Previous Position <span>· Organization</span></h3><p>Add a previous role, relevant project, or education entry. Emphasize transferable experience and accomplishments.</p></div></article>
-    </div>
-    <a class="inline-link" href="https://docs.google.com/document/d/YOUR_GOOGLE_DOC_ID/edit" target="_blank" rel="noopener noreferrer">View full résumé on Google Docs ↗</a>
-  </section>
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl>
+        <dt>Languages</dt><dd><span>SQL</span><span>Python</span><span>R</span></dd>
+        <dt>Visualization</dt><dd><span>Power BI</span><span>Tableau</span><span>Excel</span></dd>
+        <dt>Analysis</dt><dd><span>Statistics</span><span>A/B testing</span><span>forecasting</span><span>data cleaning</span></dd>
+        <dt>Tools</dt><dd><span>Git</span><span>Jupyter</span><span>BigQuery</span></dd>
+      </dl>
+    </section>
 
-  <section class="contact-section" id="contact"><div class="wrap contact-content">
-    <p class="eyebrow">04 / LET'S CONNECT</p><h2>Let's make data<br>work for decisions<span class="period">.</span></h2>
-    <p>Have a project, opportunity, or question? I'd be happy to connect.</p>
-    <a class="primary-button light-button" href="mailto:YOUR_EMAIL@example.com">Get in touch ↗</a>
-    <div class="contact-footer"><span>© <span id="year"></span> Mulualem Y. Mare</span><div><a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/YOUR_LINKEDIN_PROFILE/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="#home">Back to top ↑</a></div></div>
-  </div></section>
-</main>
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <article>
+          <h3>[Job title], [Company]</h3>
+          <p class="meta">[Start year] to present</p>
+          <ul>
+            <li>[What you did and the measurable outcome.]</li>
+            <li>[Another achievement.]</li>
+          </ul>
+        </article>
+        <article>
+          <h3>[Degree or certification], [Institution]</h3>
+          <p class="meta">[Year]</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div>
+        <p>Open to data analyst roles and collaborations.</p>
+        <!-- EDIT: your email -->
+        <p><a href="mailto:you@example.com">you@example.com</a></p>
+      </div>
+    </section>
+  </div>
+  </main>
+
+  <footer class="wrap">
+    <p>© 2026 Mulualem Y. Mare</p>
+    <a href="#">Back to top</a>
+  </footer>
 </body>
 </html>
