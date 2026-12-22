@@ -13,7 +13,7 @@ All files are intentionally placed at the ZIP root:
 ## Before publishing
 
 Open `index.html` and replace every placeholder:
-- `Your Name` and the `YN` initials
+- the `MYM` initials if you want to customize the monogram
 - `YOUR_EMAIL@example.com`
 - `YOUR_GITHUB` and each sample project repository URL
 - `YOUR_LINKEDIN`
