@@ -9,7 +9,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="home">
   <header>
     <a class="name" href="#top">Mulualem Y. Mare</a>
     <nav aria-label="Main">
@@ -23,10 +23,13 @@
 
   <main id="top">
     <section class="intro">
+      <img class="photo" src="photo.jpg" alt="Portrait of Mulualem Y. Mare" onerror="this.remove()">
       <h1>Data analyst with a background in airline operations.</h1>
       <p>I turn operational data into clear answers people can act on. Based in Alexandria, VA.</p>
-      <p class="links">
-        <a href="https://www.linkedin.com/in/mulualem-y-mare/" target="_blank" rel="noopener">LinkedIn</a>
+      <p class="links cta">
+        <a class="button" href="#projects">See my projects</a>
+        <a href="https://docs.google.com/document/d/YOUR_DOC_ID/view" target="_blank" rel="noopener">Resume</a>
+        <a href="https://www.linkedin.com/in/YOUR-PROFILE" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">GitHub</a>
       </p>
     </section>
@@ -34,7 +37,8 @@
     <section id="projects">
       <h2>Projects</h2>
 
-      <!-- Copy one <article> block for each project -->
+      <!-- Copy one <div class="cards">
+      <article> block for each project -->
       <article>
         <h3><a href="project1.html">Project one title</a></h3>
         <p><strong>Problem:</strong> The question you set out to answer.</p>
@@ -64,6 +68,7 @@
         <p><strong>Result:</strong> What you found.</p>
         <p class="links"><a href="https://github.com/YOUR-USERNAME/REPO-3" target="_blank" rel="noopener">View code on GitHub</a></p>
       </article>
+      </div>
     </section>
 
     <section id="experience">
